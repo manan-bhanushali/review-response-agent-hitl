@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+approved_replies.json
+.streamlit/secrets.toml
